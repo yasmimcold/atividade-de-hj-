@@ -1,0 +1,10 @@
+def eh_positivo(numero):
+    if numero > 0:
+        return "Positivo"
+    elif numero < 0:
+        return "Negativo"
+    else:
+        return "Zero"
+print(eh_positivo(10))   
+print(eh_positivo(-5))    
+print(eh_positivo(0))   

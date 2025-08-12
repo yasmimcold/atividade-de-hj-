@@ -1,0 +1,10 @@
+nomes = ["pamela","yasmim","Geovanna","beatriz"]
+
+nomes.append("kaio")
+nomes.append("pedro")
+
+print(nomes[0])
+print(nomes[1])
+print(nomes[2])
+print(nomes[3])
+print(nomes[4])

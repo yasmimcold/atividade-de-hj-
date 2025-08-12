@@ -1,0 +1,18 @@
+def operacoes_basicas(a, b):
+    soma = a + b
+    subtracao = a - b
+    multiplicacao = a * b
+
+    
+    if b != 0:
+        divisao = a / b
+    else:
+        divisao = "Divisão por zero não é permitida"
+
+    return soma, subtracao, multiplicacao, divisao
+
+resultado = operacoes_basicas(10, 2)
+print(resultado)
+
+resultado = operacoes_basicas(5, 0)
+print(resultado)

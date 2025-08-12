@@ -1,0 +1,10 @@
+def inicial(nome):
+    return nome[0].upper()
+print(inicial("yasmim"))
+print(inicial("pamela"))
+
+def inicial(nome):
+    if nome:
+        return nome[0].upper()
+    else:
+        return ("nome inválido")
